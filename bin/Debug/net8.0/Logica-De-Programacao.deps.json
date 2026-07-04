@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Logica-De-Programacao/1.0.0": {
+        "runtime": {
+          "Logica-De-Programacao.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Logica-De-Programacao/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

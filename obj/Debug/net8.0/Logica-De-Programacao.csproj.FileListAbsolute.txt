@@ -1,0 +1,14 @@
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\Logica-De-Programacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\Logica-De-Programacao.AssemblyInfoInputs.cache
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\Logica-De-Programacao.AssemblyInfo.cs
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\Logica-De-Programacao.csproj.CoreCompileInputs.cache
+C:\Users\aluno.den\Logica-De-Programacao\bin\Debug\net8.0\Logica-De-Programacao.exe
+C:\Users\aluno.den\Logica-De-Programacao\bin\Debug\net8.0\Logica-De-Programacao.deps.json
+C:\Users\aluno.den\Logica-De-Programacao\bin\Debug\net8.0\Logica-De-Programacao.runtimeconfig.json
+C:\Users\aluno.den\Logica-De-Programacao\bin\Debug\net8.0\Logica-De-Programacao.dll
+C:\Users\aluno.den\Logica-De-Programacao\bin\Debug\net8.0\Logica-De-Programacao.pdb
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\Logica-De-Programacao.dll
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\refint\Logica-De-Programacao.dll
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\Logica-De-Programacao.pdb
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\Logica-De-Programacao.genruntimeconfig.cache
+C:\Users\aluno.den\Logica-De-Programacao\obj\Debug\net8.0\ref\Logica-De-Programacao.dll
